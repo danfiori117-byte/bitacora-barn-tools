@@ -1,6 +1,6 @@
 {
   "_ayuda": "PANEL DE ADMIN: un código por persona. Agregar código = dar de alta. Borrar código = bloquear. Lista vacía = sin bloqueo. 'admin' = el código que puede ver los usuarios activos. 'registro' = el enlace que te da Google al publicar el programa de la hoja.",
-  "codigos": ["DANY-1999", "ALEXIS-2020", "LUIS-2021", "Erick-2022"],
-  "admin": "DANY-1999",
+  "codigos": ["DANY-2026", "ALEXIS-2020", "LUIS-2021", "Erick-2022"],
+  "admin": "DANY-2026",
   "registro": "https://script.google.com/macros/s/AKfycbw61hDmEXuv23Oep7h_obCiDLkDxEZYb0PflSSiND0MhT-FC_1aMk8Ax2b7Q07XbI-D/exec"
 }
